@@ -1,0 +1,19 @@
+import { Input } from "@/components/ui/input";
+import { UserNav } from "./user-nav";
+
+export function Header() {
+  return (
+    <div className="border-b">
+      <div className="flex h-16 items-center px-4">
+        <div className="ml-auto flex items-center space-x-4">
+          <Input
+            type="search"
+            placeholder="Search..."
+            className="md:w-[100px] lg:w-[300px]"
+          />
+          <UserNav />
+        </div>
+      </div>
+    </div>
+  );
+}
